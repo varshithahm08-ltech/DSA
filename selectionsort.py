@@ -1,0 +1,8 @@
+numbers=[64,25,12,22,11]
+n=len(numbers)
+for i in range(n):
+    mid_index=iffor j in range(i+1,n):
+    if numbers[j]<numbers[min_index]:
+        min_index=j
+        numbers[i],numbers[min_index]=numbers[min_index],numbers[i]
+print(numbers)
